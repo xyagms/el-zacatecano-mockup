@@ -4,20 +4,37 @@
 @media(max-width:900px){nav{gap:20px}.header-logo,.header-logo img{width:280px}.header-logo img{height:108px}h1{font-size:39px}.section{padding:65px 5%;gap:5%}.brand-panel{min-height:260px}.visit{padding:65px 5%;gap:5%}.visit-details{padding-left:10%}.ribbon{font-size:9px;letter-spacing:1px}.actions{gap:14px}}
 @media(max-width:600px){.topline{font-size:9px;letter-spacing:1px}.topline>span:nth-child(2){display:none}header{flex-direction:column;gap:6px;padding:10px 5% 12px}.header-logo,.header-logo img{width:290px;max-width:100%}.header-logo img{height:112px}nav{width:100%;justify-content:space-between;gap:10px;font-size:13px}.hero-photo{height:330px}.hero-photo>img{object-position:center}.photo-label{left:20px;bottom:20px;font-size:10px;padding:12px 15px}.hero-copy{display:flex;flex-direction:column;align-items:flex-start;padding:28px 6%}h1{font-size:39px}h1 em{font-size:29px}.intro{margin:18px 0 20px}.button{padding:15px 18px}.text-link{font-size:13px}.actions{gap:18px}.hero-bottom{width:100%;font-size:8px;letter-spacing:.5px;margin-top:26px}.ribbon{padding:17px 6%;font-size:9px}.ribbon>span:first-child,.ribbon>i:first-of-type{display:none}.ribbon i{font-size:20px}.section{grid-template-columns:1fr;padding:50px 6%;gap:35px}.brand-panel{min-height:250px}h2{font-size:43px}.menu h3{font-size:34px}.visit{grid-template-columns:1fr;padding:50px 6%;gap:35px}.visit h2{font-size:70px}.visit-details{padding:30px 0 0;border:0;border-top:1px solid #ffffff50}.footer-top{flex-wrap:wrap;gap:25px;padding-bottom:30px}.footer-top p{margin:0}.fine-print{flex-direction:column;gap:10px}footer{padding:35px 6% 25px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-/* Softer edges and more relaxed spacing, without changing the brand palette. */
-header{padding-bottom:24px}
-nav a{border-radius:999px;padding:12px 18px}
-.nav-visit{border:1px solid #ffffff65}
-.hero-photo{width:94%;margin:0 auto;border-radius:32px}
-.photo-label,.button{border-radius:999px}
-.button{padding-left:27px;padding-right:27px}
-.hero-copy{padding-top:42px;padding-bottom:42px}
-.hero-bottom{border-color:#ffffff20}
-.brand-panel{border-radius:28px;box-shadow:0 12px 30px #0000000c}
-.menu{border:0;border-radius:36px;margin:0 3%;padding:70px 5%}
-.menu-note{border:0;border-radius:24px;padding:32px;background:white;box-shadow:0 8px 28px #00000005}
-.visit{border-radius:36px;margin:45px 3% 0;padding:65px 5%}
-.story{padding-top:80px;padding-bottom:80px}
-.text-link{border-bottom-color:#8886}
-@media(max-width:900px){nav{gap:10px}nav a{padding:12px}.hero-photo{border-radius:26px}}
-@media(max-width:600px){header{padding-bottom:18px}nav{gap:6px}nav a{padding:10px 12px}.hero-photo{width:92%;height:320px;border-radius:24px}.photo-label{left:16px;bottom:16px;padding:10px 14px}.hero-copy{padding:30px 6% 36px}.actions{gap:14px}.button{padding-left:22px;padding-right:22px}.brand-panel{border-radius:24px}.story{padding-top:50px;padding-bottom:50px}.menu{margin:0 4%;padding:38px 6%;border-radius:28px;gap:25px}.menu-note{border-radius:20px;padding:24px}.menu h2{font-size:39px}.menu h3{font-size:31px}.visit{margin:30px 4% 0;padding:40px 7%;border-radius:28px}.visit h2{font-size:62px}}
+
+/* Restaurant-first composition: broad sections, restrained curves, editorial type. */
+header{padding:10px 6%;border-bottom:1px solid #ffffff20}
+nav a{padding:12px 4px}.nav-visit{border-bottom:1px solid #ffffff70}
+.button{border-radius:7px;padding:16px 26px}.photo-label{border-radius:5px}
+.brand-panel{border-radius:10px;box-shadow:none}
+.menu{margin:0;border-radius:0;background:#fafafa;border-top:1px solid #e4e4e4;border-bottom:1px solid #e4e4e4}
+.menu-note{border:0;border-left:1px solid #d8d8d8;padding:10px 0 10px 12%;background:none;box-shadow:none;border-radius:0}
+.visit{margin:0;border-radius:0}
+.story{padding-top:100px;padding-bottom:100px}
+@media(min-width:1000px){
+.header-logo,.header-logo img{width:280px}.header-logo img{height:108px}
+.hero{position:relative;min-height:610px;display:block}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;margin:0;border-radius:0;overflow:hidden}
+.hero-photo>img{object-position:65% 50%}
+.hero-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.89) 0%,rgba(0,0,0,.73) 30%,rgba(0,0,0,.24) 60%,rgba(0,0,0,.06) 100%)}
+.hero-photo .photo-label{left:auto;right:5%;bottom:32px;z-index:1}
+.vertical-label{z-index:1}
+.hero-copy{position:relative;z-index:1;width:65%;min-height:610px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:60px 0 52px 6%;pointer-events:none}
+.hero-copy a{pointer-events:auto}
+h1{font-size:clamp(62px,5.9vw,92px);line-height:1.04;letter-spacing:-1.5px}
+h1 em{font-size:.62em;margin-top:16px}
+.hero-copy .intro{max-width:410px;font-size:17px;margin:26px 0;color:#fff}
+.hero-copy .actions{gap:30px}
+.hero-copy .hero-bottom{margin-top:42px;width:85%;max-width:470px;letter-spacing:1px}
+.ribbon{padding:15px 6%;font-size:11px}
+.section{padding-left:9%;padding-right:9%;gap:10%}
+.story h2,.menu h2{font-size:64px;line-height:1.07}
+.story-copy p:not(.eyebrow){max-width:440px;line-height:1.9}
+.visit{padding:85px 9%}.visit h2{font-size:88px}
+}
+@media(min-width:1800px){.hero-copy{padding-left:7%}}
+@media(max-width:999px){.hero-photo{width:96%;margin:0 auto;border-radius:10px}.hero-copy{padding-top:35px;padding-bottom:40px}.photo-label{font-size:10px}}
+@media(max-width:600px){header{padding:10px 5% 15px}.hero-photo{width:94%;height:320px;border-radius:9px}.button{padding:15px 20px}.story{padding-top:55px;padding-bottom:55px}.menu-note{padding:25px 0 0;border-left:0;border-top:1px solid #d8d8d8}.visit h2{font-size:62px}}

@@ -15,3 +15,6 @@ User requested logo at front top and food/restaurant main picture. Moved origina
 
 ## Softer styling
 User requested less sharp/square. Added inset rounded hero image, pill buttons/navigation, rounded brand panel, softer menu card and rounded visit panel. Same black/white/green/red and logo preserved.
+
+## Desktop restaurant direction
+User felt rounded card version resembled social media/phone app. Replaced pill/card aesthetic with restrained 7–10px radii, broad full-width sections and desktop cinematic photo hero with readable dark gradient, larger editorial headline and buttons. Mobile keeps image above text.
