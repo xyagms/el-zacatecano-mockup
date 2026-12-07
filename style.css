@@ -90,7 +90,7 @@ h1 em{font-size:.62em;margin-top:16px}
 .pickup-menu .menu-item>div.dish-details{display:flex;flex-direction:column;gap:6px;align-items:flex-start;flex:1;min-width:0}
 .pickup-menu .dish-name{font:600 16px/1.4 'DM Sans',Arial,sans-serif;margin:0;overflow-wrap:break-word}.pickup-menu .dish-number{font-size:11px;color:#666;line-height:1.2}.pickup-menu .dish-price{font-size:15px;font-weight:500}.dish-selected{color:var(--green);font-size:12px;font-weight:600;min-height:19px}
 .pickup-menu .menu-item>div.dish-side{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;flex:none;width:120px}
-.dish-photo{position:relative;overflow:hidden;width:120px;max-height:128px;border-radius:8px;background:#171717;isolation:isolate;contain:paint}
+.dish-photo{position:relative;overflow:hidden;width:120px;border-radius:8px;background:#171717;isolation:isolate;contain:paint}
 .dish-photo img{position:absolute;max-width:none;height:auto;display:block;pointer-events:none}
 .add-item{min-width:100px;min-height:40px;padding:7px 20px;border:1px solid #d5ddd6;border-radius:6px;background:#fff;color:var(--green);font-size:14px;font-weight:700;box-shadow:0 2px 6px #00000008}.add-item:hover{background:#f0f6f1}.add-item:disabled{opacity:.5}
 .basket-desktop{position:sticky;top:20px}.basket-panel{background:#fff;border:1px solid #e0e3df;border-radius:12px;padding:22px;max-height:85vh;overflow:auto}
