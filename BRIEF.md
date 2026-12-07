@@ -21,3 +21,6 @@ User felt rounded card version resembled social media/phone app. Replaced pill/c
 
 ## Background photo reference
 User supplied Taco Bell mobile screenshot: wants photo as background behind heading/buttons, not separate photo/text blocks. Extended full-bleed background hero to mobile/tablet with centered bottom-overlay copy and dark gradient. Desktop background retained; logo stays above.
+
+## No decorative symbols
+User requested removal of emojis. Removed all decorative arrows and star symbols from copy/buttons, including English/Spanish toggle. Text-only labels.
