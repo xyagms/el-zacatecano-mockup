@@ -60,3 +60,19 @@ h1 em{font-size:.62em;margin-top:16px}
 .hero-copy .actions{gap:15px}
 .hero-copy .button{padding:15px 20px}
 }
+/* Printed-menu content presented as a readable restaurant menu. */
+.restaurant-menu{padding:85px 7%;background:#fafafa;border-top:1px solid #e5e5e5;scroll-margin-top:20px}
+.menu-heading{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.menu-heading h2{font-size:64px}.menu-intro{max-width:650px;color:#555;margin:24px 0 30px}
+.menu-controls{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px;max-width:800px}
+.menu-controls label{display:block;font-size:14px;font-weight:600;margin-bottom:8px}
+.menu-controls input,.menu-controls select{width:100%;min-height:50px;background:#fff;border:1px solid #b8beb9;border-radius:5px;font:16px 'DM Sans',Arial,sans-serif;padding:12px;color:#151515}
+.menu-controls input:focus,.menu-controls select:focus{outline:2px solid var(--green);outline-offset:2px}
+.menu-count{font-size:13px;color:#555;margin:16px 0 35px}
+.menu-group{margin-bottom:45px}.menu-group h3{font-size:38px;color:var(--green);border-bottom:2px solid var(--green);padding-bottom:14px;margin-bottom:3px}
+.menu-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:55px}
+.menu-item{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:19px 0;border-bottom:1px solid #dedede;font-size:17px}
+.menu-item>div{display:flex;gap:12px;align-items:baseline;min-width:0}.dish-number{color:#687068;font-size:12px;min-width:24px}.dish-name{font-weight:500}.dish-price{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+[hidden]{display:none!important}.restaurant-phone a{font-size:23px;display:inline-block;padding:10px 0}.restaurant-hours h4{font-size:18px;margin:15px 0 10px}.restaurant-hours dl{font-size:14px;margin:0;max-width:350px}.restaurant-hours dl>div{display:flex;justify-content:space-between;gap:18px;padding:7px 0}.restaurant-hours dd{margin:0;white-space:nowrap}
+@media(min-width:1000px){.restaurant-menu{padding:85px 9%}}
+@media(max-width:600px){.restaurant-menu{padding:50px 6%}.menu-heading{align-items:flex-start;flex-direction:column;gap:20px}.menu-heading h2{font-size:46px}.menu-controls{grid-template-columns:1fr;gap:16px}.menu-list{grid-template-columns:1fr}.menu-group h3{font-size:32px}.menu-item{font-size:16px;gap:12px;padding:17px 0}.menu-group{margin-bottom:32px}.menu-item>div{gap:8px}}

@@ -24,3 +24,6 @@ User supplied Taco Bell mobile screenshot: wants photo as background behind head
 
 ## No decorative symbols
 User requested removal of emojis. Removed all decorative arrows and star symbols from copy/buttons, including English/Spanish toggle. Text-only labels.
+
+## Menu supplied December 7
+Both printed-menu images supplied by user, transcribed to menu.json and static HTML: numbered dishes 1–40 plus six desserts. Prices preserved, including #40 Consome $13.99 and #35 Quesadilla de Birria $15.50. Added text-only telephone link (940) 218-1957 and printed hours: Sun–Thu 9AM–10PM, Fri–Sat 9AM–11PM. Menu prints ZIP 76210 whereas public sources gave 76205: omit ZIP pending confirmation, retain street and city. Search normalizes accents; filters apply to static accessible markup. Menu source images not displayed (contain phone icon contrary to user preference). Hero stays illustrative, not substituted with low-res menu crops. No online ordering/payment implied.
