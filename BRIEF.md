@@ -12,3 +12,6 @@ Use black and white with Mexican flag green and red; actual supplied logo must l
 
 ## Opening revision
 User requested logo at front top and food/restaurant main picture. Moved original logo into black header and full-width food hero immediately beneath navigation, ahead of intro text on all devices. Existing illustrative photo retained; no real restaurant photo supplied.
+
+## Softer styling
+User requested less sharp/square. Added inset rounded hero image, pill buttons/navigation, rounded brand panel, softer menu card and rounded visit panel. Same black/white/green/red and logo preserved.
