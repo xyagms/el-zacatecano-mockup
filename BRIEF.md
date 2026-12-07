@@ -6,3 +6,6 @@ Logo: user attachment, unchanged, cropped visually using CSS only.
 Food photograph: illustrative Unsplash photo-1551504734-5ee1c4a1479b, not restaurant food. Disclosed in footer. Replace with owner's food photographs before production.
 Preview destination: separate xyagms GitHub Pages concept, consistent with prior restaurant preview workflow. No client live site changes.
 Launch requirements: owner-approved menu, hours, phone, real photographs, domain, production SEO/analytics as appropriate. Preview noindex.
+
+## User correction during build
+Use black and white with Mexican flag green and red; actual supplied logo must lead the front opening. Updated accordingly. Original logo retained without recoloring.
