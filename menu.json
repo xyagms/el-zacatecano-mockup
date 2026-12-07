@@ -3,276 +3,322 @@
     "number": 1,
     "name": "3 Gorditas",
     "price": 12.5,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "1"
   },
   {
     "number": 2,
     "name": "Carne Guisada",
     "price": 11.5,
-    "category": "plates"
+    "category": "plates",
+    "id": "2"
   },
   {
     "number": 3,
     "name": "Fajitas",
     "price": 15.99,
-    "category": "plates"
+    "category": "plates",
+    "id": "3"
   },
   {
     "number": 4,
     "name": "3 Tacos w/ Rice & Beans",
     "price": 12.5,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "4"
   },
   {
     "number": 5,
     "name": "Burrito",
     "price": 12.99,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "5"
   },
   {
     "number": 6,
     "name": "Quesadillas",
     "price": 12.99,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "6"
   },
   {
     "number": 7,
     "name": "Chile Relleno",
     "price": 12.99,
-    "category": "plates"
+    "category": "plates",
+    "id": "7"
   },
   {
     "number": 8,
     "name": "3 Sopes",
     "price": 12.5,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "8"
   },
   {
     "number": 9,
     "name": "Torta",
     "price": 12.99,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "9"
   },
   {
     "number": 10,
     "name": "Enchiladas — Rice & Beans",
     "price": 12.99,
-    "category": "plates"
+    "category": "plates",
+    "id": "10"
   },
   {
     "number": 11,
     "name": "Cóctel de Camarón",
     "price": 16.99,
-    "category": "seafood"
+    "category": "seafood",
+    "id": "11"
   },
   {
     "number": 12,
     "name": "Tostada de Camarón",
     "price": 8.5,
-    "category": "seafood"
+    "category": "seafood",
+    "id": "12"
   },
   {
     "number": 13,
     "name": "Hamburguesa",
     "price": 9.5,
-    "category": "sides"
+    "category": "sides",
+    "id": "13"
   },
   {
     "number": 14,
     "name": "Menudo",
     "price": 16.99,
-    "category": "soups"
+    "category": "soups",
+    "id": "14"
   },
   {
     "number": 15,
     "name": "Flautas",
     "price": 12.99,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "15"
   },
   {
     "number": 16,
     "name": "Chicken Nuggets",
     "price": 7.5,
-    "category": "sides"
+    "category": "sides",
+    "id": "16"
   },
   {
     "number": 17,
     "name": "Carne Asada",
     "price": 15.99,
-    "category": "plates"
+    "category": "plates",
+    "id": "17"
   },
   {
     "number": 18,
     "name": "Muchos Nachos",
     "price": 12.99,
-    "category": "sides"
+    "category": "sides",
+    "id": "18"
   },
   {
     "number": 19,
     "name": "Pambazo",
     "price": 12.99,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "19"
   },
   {
     "number": 20,
     "name": "Bistek a la Mexicana",
     "price": 14.99,
-    "category": "plates"
+    "category": "plates",
+    "id": "20"
   },
   {
     "number": 21,
     "name": "Asado de Puerco",
     "price": 11.5,
-    "category": "plates"
+    "category": "plates",
+    "id": "21"
   },
   {
     "number": 22,
     "name": "Mojarra Frita",
     "price": 16.99,
-    "category": "seafood"
+    "category": "seafood",
+    "id": "22"
   },
   {
     "number": 23,
     "name": "Filete Empanizado",
     "price": 14.99,
-    "category": "seafood"
+    "category": "seafood",
+    "id": "23"
   },
   {
     "number": 24,
     "name": "Tostada de Ceviche",
     "price": 8.5,
-    "category": "seafood"
+    "category": "seafood",
+    "id": "24"
   },
   {
     "number": 25,
     "name": "Caldo de Pescado",
     "price": 18.99,
-    "category": "soups"
+    "category": "soups",
+    "id": "25"
   },
   {
     "number": 26,
     "name": "Caldo de Res",
     "price": 15.99,
-    "category": "soups"
+    "category": "soups",
+    "id": "26"
   },
   {
     "number": 27,
     "name": "Pozole",
     "price": 16.99,
-    "category": "soups"
+    "category": "soups",
+    "id": "27"
   },
   {
     "number": 28,
     "name": "Elote",
     "price": 5.99,
-    "category": "sides"
+    "category": "sides",
+    "id": "28"
   },
   {
     "number": 29,
     "name": "5 Tacos",
     "price": 13.99,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "29"
   },
   {
     "number": 30,
     "name": "Birria de Borrego",
     "price": 13.99,
-    "category": "birria"
+    "category": "birria",
+    "id": "30"
   },
   {
     "number": 31,
     "name": "Torta Cubana",
     "price": 13.99,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "31"
   },
   {
     "number": 32,
     "name": "Camarones a la Diabla",
     "price": 16.99,
-    "category": "seafood"
+    "category": "seafood",
+    "id": "32"
   },
   {
     "number": 33,
     "name": "Tacos de Birria",
     "price": 16.99,
-    "category": "birria"
+    "category": "birria",
+    "id": "33"
   },
   {
     "number": 34,
     "name": "Burrito de Birria",
     "price": 12.99,
-    "category": "birria"
+    "category": "birria",
+    "id": "34"
   },
   {
     "number": 35,
     "name": "Quesadilla de Birria",
     "price": 15.5,
-    "category": "birria"
+    "category": "birria",
+    "id": "35"
   },
   {
     "number": 36,
     "name": "Tacos de Tripa",
     "price": 16.99,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "36"
   },
   {
     "number": 37,
     "name": "Torta de Birria",
     "price": 12.99,
-    "category": "birria"
+    "category": "birria",
+    "id": "37"
   },
   {
     "number": 38,
     "name": "Wet Burrito",
     "price": 12.99,
-    "category": "taqueria"
+    "category": "taqueria",
+    "id": "38"
   },
   {
     "number": 39,
     "name": "Queso",
     "price": 9.99,
-    "category": "sides"
+    "category": "sides",
+    "id": "39"
   },
   {
     "number": 40,
     "name": "Consome",
     "price": 13.99,
-    "category": "soups"
+    "category": "soups",
+    "id": "40"
   },
   {
     "number": null,
     "name": "Churros de vainilla",
     "price": 2.99,
-    "category": "desserts"
+    "category": "desserts",
+    "id": "dessert-1"
   },
   {
     "number": null,
     "name": "Churros de cajeta",
     "price": 2.99,
-    "category": "desserts"
+    "category": "desserts",
+    "id": "dessert-2"
   },
   {
     "number": null,
     "name": "Chocoflan",
     "price": 6.99,
-    "category": "desserts"
+    "category": "desserts",
+    "id": "dessert-3"
   },
   {
     "number": null,
     "name": "Flan",
     "price": 4.99,
-    "category": "desserts"
+    "category": "desserts",
+    "id": "dessert-4"
   },
   {
     "number": null,
     "name": "Flan Napolitano",
     "price": 6.99,
-    "category": "desserts"
+    "category": "desserts",
+    "id": "dessert-5"
   },
   {
     "number": null,
     "name": "Arroz con Leche",
     "price": 4.99,
-    "category": "desserts"
+    "category": "desserts",
+    "id": "dessert-6"
   }
 ]

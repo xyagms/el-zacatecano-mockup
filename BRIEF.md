@@ -27,3 +27,6 @@ User requested removal of emojis. Removed all decorative arrows and star symbols
 
 ## Menu supplied December 7
 Both printed-menu images supplied by user, transcribed to menu.json and static HTML: numbered dishes 1–40 plus six desserts. Prices preserved, including #40 Consome $13.99 and #35 Quesadilla de Birria $15.50. Added text-only telephone link (940) 218-1957 and printed hours: Sun–Thu 9AM–10PM, Fri–Sat 9AM–11PM. Menu prints ZIP 76210 whereas public sources gave 76205: omit ZIP pending confirmation, retain street and city. Search normalizes accents; filters apply to static accessible markup. Menu source images not displayed (contain phone icon contrary to user preference). Hero stays illustrative, not substituted with low-res menu crops. No online ordering/payment implied.
+
+## Photo-led pickup menu
+User requested DoorDash-style pickup selection with menu photos. Added 40 CSS-clipped food-photo windows using the original supplied menu images (no invented dish photos), 46 Add controls including six unpictured desserts, local in-memory quantity bag, exact-cent subtotal, desktop sticky basket and mobile native dialog. Clearly labeled preview; no online order/payment submission; call restaurant for actual order. No personal information collected or persisted.
