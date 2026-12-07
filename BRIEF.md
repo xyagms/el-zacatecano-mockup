@@ -9,3 +9,6 @@ Launch requirements: owner-approved menu, hours, phone, real photographs, domain
 
 ## User correction during build
 Use black and white with Mexican flag green and red; actual supplied logo must lead the front opening. Updated accordingly. Original logo retained without recoloring.
+
+## Opening revision
+User requested logo at front top and food/restaurant main picture. Moved original logo into black header and full-width food hero immediately beneath navigation, ahead of intro text on all devices. Existing illustrative photo retained; no real restaurant photo supplied.
