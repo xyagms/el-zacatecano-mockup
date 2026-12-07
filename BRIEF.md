@@ -30,3 +30,6 @@ Both printed-menu images supplied by user, transcribed to menu.json and static H
 
 ## Photo-led pickup menu
 User requested DoorDash-style pickup selection with menu photos. Added 40 CSS-clipped food-photo windows using the original supplied menu images (no invented dish photos), 46 Add controls including six unpictured desserts, local in-memory quantity bag, exact-cent subtotal, desktop sticky basket and mobile native dialog. Clearly labeled preview; no online order/payment submission; call restaurant for actual order. No personal information collected or persisted.
+
+## Separate Order Online route and every-item imagery
+User wants menu hidden until clicking Order Online. Landing page now has CTA links to order.html, no menu cards/basket, and home.js for language switching only. order.html has all 46 photos and order selection. Six missing dessert photos generated as illustrative images, visibly labeled. Full prompts and workspace asset filenames: assets/IMAGE-NOTES.md. Laptop sidebar from 1000px; narrow laptop uses single-column food cards beside bag. Real order submission still not connected.

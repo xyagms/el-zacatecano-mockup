@@ -70,6 +70,6 @@ document.querySelector('#clear-basket').addEventListener('click',()=>{bag.clear(
 mobileBag.addEventListener('click',()=>{bagDialog.append(bagPanel);bagDialog.showModal();document.querySelector('#close-basket').focus();});
 document.querySelector('#close-basket').addEventListener('click',()=>bagDialog.close());
 bagDialog.addEventListener('close',()=>{bagHome.append(bagPanel);if(!mobileBag.hidden)mobileBag.focus();});
-window.matchMedia('(min-width: 1100px)').addEventListener('change',event=>{if(event.matches&&bagDialog.open)bagDialog.close();});
+window.matchMedia('(min-width: 1000px)').addEventListener('change',event=>{if(event.matches&&bagDialog.open)bagDialog.close();});
 toggle.addEventListener('click',renderBag);
 renderBag();
