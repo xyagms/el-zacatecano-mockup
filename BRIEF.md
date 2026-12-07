@@ -1,0 +1,8 @@
+# El Zacatecano — Denton concept
+Requested December 7, 2026: website for Taqueria El Zacatecano using supplied logo. Separate static concept; suitable for later WordPress implementation, no production integration.
+Design: charcoal, cream, forest green, restrained red, large serif editorial type, Mexican restaurant not SaaS template. Mobile navigation, bilingual English/Spanish copy, directions, menu availability notice.
+Address: 717 S Interstate 35 E, Suite 100, Denton TX 76205. Corroborated public listings https://comingsoonproject.com/project/taqueria-el-zacatecano-denton-d0a7da/ and https://dfwmoorehomes.com/blog/denton-halloween-has-outgrown-the-square-heres-the-rest-of-october-from-the-edges-of-town . Owner confirmation needed before launch. No verified phone, official menu/prices, hours, or owner story; do not invent these. No orders/payments collected.
+Logo: user attachment, unchanged, cropped visually using CSS only.
+Food photograph: illustrative Unsplash photo-1551504734-5ee1c4a1479b, not restaurant food. Disclosed in footer. Replace with owner's food photographs before production.
+Preview destination: separate xyagms GitHub Pages concept, consistent with prior restaurant preview workflow. No client live site changes.
+Launch requirements: owner-approved menu, hours, phone, real photographs, domain, production SEO/analytics as appropriate. Preview noindex.
