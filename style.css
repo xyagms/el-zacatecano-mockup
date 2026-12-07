@@ -38,3 +38,25 @@ h1 em{font-size:.62em;margin-top:16px}
 @media(min-width:1800px){.hero-copy{padding-left:7%}}
 @media(max-width:999px){.hero-photo{width:96%;margin:0 auto;border-radius:10px}.hero-copy{padding-top:35px;padding-bottom:40px}.photo-label{font-size:10px}}
 @media(max-width:600px){header{padding:10px 5% 15px}.hero-photo{width:94%;height:320px;border-radius:9px}.button{padding:15px 20px}.story{padding-top:55px;padding-bottom:55px}.menu-note{padding:25px 0 0;border-left:0;border-top:1px solid #d8d8d8}.visit h2{font-size:62px}}
+/* Reference-inspired image background on mobile and tablet as well as desktop. */
+@media(max-width:999px){
+.hero{position:relative;display:block;min-height:660px}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;margin:0;border-radius:0}
+.hero-photo>img{width:100%;height:100%;object-fit:cover;object-position:50% 36%}
+.hero-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 15%,rgba(0,0,0,.15) 35%,rgba(0,0,0,.78) 66%,rgba(0,0,0,.92) 100%)}
+.hero-photo .photo-label,.hero-photo .vertical-label{display:none}
+.hero-copy{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:660px;padding:270px 6% 42px;text-align:center;background:none}
+.hero-copy h1{font-size:54px;line-height:1.05;grid-row:auto;text-shadow:0 2px 10px #0005}
+.hero-copy h1 em{font-size:.65em;margin-top:12px}
+.hero-copy .intro{max-width:470px;margin:22px 0;color:#fff;font-size:17px;line-height:1.6}
+.hero-copy .actions{justify-content:center;gap:24px}
+.hero-copy .hero-bottom{display:none}
+}
+@media(max-width:600px){
+.hero,.hero-copy{min-height:650px}
+.hero-copy{padding:270px 6% 34px}
+.hero-copy h1{font-size:44px}
+.hero-copy .intro{font-size:16px;margin:20px 0}
+.hero-copy .actions{gap:15px}
+.hero-copy .button{padding:15px 20px}
+}

@@ -18,3 +18,6 @@ User requested less sharp/square. Added inset rounded hero image, pill buttons/n
 
 ## Desktop restaurant direction
 User felt rounded card version resembled social media/phone app. Replaced pill/card aesthetic with restrained 7–10px radii, broad full-width sections and desktop cinematic photo hero with readable dark gradient, larger editorial headline and buttons. Mobile keeps image above text.
+
+## Background photo reference
+User supplied Taco Bell mobile screenshot: wants photo as background behind heading/buttons, not separate photo/text blocks. Extended full-bleed background hero to mobile/tablet with centered bottom-overlay copy and dark gradient. Desktop background retained; logo stays above.
